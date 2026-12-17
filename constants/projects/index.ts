@@ -111,6 +111,20 @@ export const PROJECTS: Project[] = [
         },
     },
     {
+        name: "Thirumba (திரும்ப) - Loop the part of a song you love",
+        stack: "React | TypeScript | Supabase | Spotify Web API",
+        description: "Thirumba, Tamil for \"again\", repeats any part of a song playing on your Spotify. Drag A and B over the bit you love and it loops it on your phone, computer or speaker, without copying or changing any audio. Loops are saved and synced across devices, a personal heatmap shows where you replay each song most, and you can pick songs straight from your own playlists and liked songs. It is an installable web app with one-tap Spotify sign-in, an illustrated Home Screen install guide, and an opt-in server looper that keeps the loop going with the screen off. Currently in private beta.",
+        githubLink: "",
+        websiteLink: "https://thirumba.vercel.app",
+        category: "web",
+        techDescriptions: {
+            "React": "Installable PWA with a canvas timeline",
+            "TypeScript": "Latency-aware A–B loop engine",
+            "Supabase": "Sign-in, synced loops, heatmap, edge functions",
+            "Spotify Web API": "Playback control, playlists, PKCE auth",
+        },
+    },
+    {
         name: "Cosmic Breakout- Endless Runner Mobile Game",
         stack: "GDevelop5",
         description: "A endless runner mobile game developed using GDevelop5.",

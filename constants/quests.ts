@@ -31,6 +31,13 @@ const QUEST_THEMES: Array<{
         desc: "A local-first CLI that audits what an npm dependency tree can execute — install scripts, native build hooks, AI-agent hooks, IDE task files — and answers \"am I hit?\" in seconds when a package is compromised. Structural detection that works on day zero: it flags the execution surface a dependency bump introduced, scans vendored node_modules inside tarballs and Docker layers, and never phones home. Zero telemetry, 3 runtime deps, 270+ tests. The ward that holds the gate before any advisory exists.",
     },
     {
+        match: "Thirumba",
+        fullTitle: "THIRUMBA — THE ENDLESS ENCORE",
+        stars: 4,
+        category: "web",
+        desc: "Thirumba (திரும்ப) is Tamil for \"again\". Mark A and B on any song playing on your Spotify and it replays just that part, on your phone, laptop or speaker, without touching the audio. Loops sync across devices, a heatmap shows where you replay each song most, and your playlists and liked songs are one tap away. An installable web app with one-tap Spotify sign-in and a server looper that keeps going with the screen off. Private beta; the demo is open to all.",
+    },
+    {
         match: "Coin-Op Corner",
         fullTitle: "COIN-OP CORNER — THE TEN-CABINET ARCADE",
         stars: 4,

@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.0.4] - 2026-12-17
+
+### Added
+- **New quest: Thirumba** — the Spotify song-section looper joins the projects world as a 4-star WEB quest ("THIRUMBA — THE ENDLESS ENCORE"), second in the quest list, with a link to the live site and four tech rewards.
+
 ## [1.0.0.3] - 2026-11-10
 
 ### Added
