@@ -1,22 +1,52 @@
+export const SOCIAL_LINKS = {
+  LINKEDIN: "https://www.linkedin.com/in/raghul-s25",
+  GITHUB: "https://www.github.com/itsraghul",
+  EMAIL: "mailto:raghul2521@gmail.com",
+  VELT: "https://velt.dev",
+} as const;
 
 export const HOMEPAGE_INFO = {
-    GREETING: "Hello There!",
-    NAME_INFO: "I'm Raghul S",
-    BASIC_DESC: "A software engineer dedicated to innovation, transformation, and inspiring through the boundless possibilities of technology.",
-    ROLE: "Founding Software Engineer @ Velt",
-    TAGLINE: "Building the future, one line of code at a time.",
-    CTA_PRIMARY: { label: "View My Work", href: "/projects" },
-    CTA_SECONDARY: { label: "Get in Touch", href: "https://www.linkedin.com/in/raghul-s-a59967192/" },
+  GREETING: "Founding Software Engineer @ Velt",
+  NAME_INFO: "Raghul S",
+  HEADLINE: "Engineering systems that feel effortless.",
+  BASIC_DESC:
+    "Founding Software Engineer crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
+  ROLE: "Founding Software Engineer @ Velt",
+  TAGLINE: "Precision in every system. Simplicity in every interface.",
+  CTA_PRIMARY: { label: "Experience Wrapped", href: "/experience" },
+  CTA_SECONDARY: { label: "Selected Work", href: "/projects" },
 } as const;
 
 export const FEATURED_STATS = [
-    { value: 3, suffix: "+", label: "Years Experience" },
-    { value: 8, suffix: "+", label: "Projects Built" },
-    { value: 12, suffix: "+", label: "Technologies" },
+  { value: 3, suffix: "+", label: "Years Shipping", detail: "Velt, Zoho & Microsoft" },
+  { value: 100, suffix: "M+", label: "Events Processed", detail: "Real-time analytics & pipelines" },
+  { value: 80, suffix: "%", label: "Load Reduced", detail: "Redis & multi-layer caching" },
+  { value: 11, suffix: "+", label: "Products Built", detail: "Web, security, arcade & developer tools" },
 ] as const;
 
 export const CURRENTLY_BUILDING = {
-    text: "Currently building real-time collaboration & AI-powered workflow automation at Velt",
-    link: "https://velt.dev",
-    active: true,
+  text: "Real-time collaboration & AI-powered workflow automation at Velt",
+  link: "https://velt.dev",
+  active: true,
 } as const;
+
+export const ENGINEERING_PRINCIPLES = [
+  {
+    index: "01",
+    title: "Clarity over complexity",
+    description:
+      "The best software hides intricate distributed machinery behind interfaces that feel obvious from the first click.",
+  },
+  {
+    index: "02",
+    title: "Performance as a feature",
+    description:
+      "Latency shapes perception. From Redis caching to Cloud Tasks distribution, every millisecond matters.",
+  },
+  {
+    index: "03",
+    title: "Built to endure",
+    description:
+      "Clean architecture, SOLID abstractions, and automated Playwright & JUnit test suites keep velocity high long after launch.",
+  },
+] as const;

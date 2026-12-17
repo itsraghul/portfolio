@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.0.0] - 2026-12-17
+
+### Added
+- **Apple-inspired editorial redesign** across the entire portfolio — Geist Sans display typography with tight negative tracking, obsidian dark mode and ceramic light mode, frosted-glass navigation bar with animated active pill, and an asymmetric 12-column Apple bento showcase on the homepage.
+- **Spotify Wrapped Career Experience (`/experience`)** — interactive 8-slide story deck with top segmented progress bars, auto-advance with play/pause, tap/swipe/keyboard controls, dynamic per-chapter color worlds (Velt, ZOHO, Microsoft), animated top-stack ranking, shareable summary poster card, and an instant `Wrapped / Classic` mode toggle (`?view=classic`).
+- **Latest project spotlight (`Thirumba`)** — all 11 projects (including `Thirumba`, `Coin-Op Corner`, and `lockwarden`) sorted strictly newest-first with `Thirumba` featured at the top and marked with a `Latest` badge.
+- **Skills Overview + 3D Orbit toggle (`/skills`)** — architectural 4-domain capability grid as the default view alongside a segmented toggle to launch the interactive 3D globe.
+
+### Changed
+- Streamlined `/about`, `/projects`, `/skills`, and `/others` into a unified minimal visual language with consistent social links and polished project copy.
+- Updated GitHub Actions CI workflow to run `npm run lint` and `npm run build` on pull requests.
+
 ## [1.0.0.4] - 2026-12-17
 
 ### Added

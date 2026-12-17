@@ -1,20 +1,31 @@
 import type { Metadata } from "next";
+import localFont from "next/font/local";
 import "./globals.css";
-import { fontVariables } from "@/app/fonts";
-import BridgeNav from "@/components/bridge/BridgeNav";
-import PageVeil from "@/components/bridge/PageVeil";
-import BridgeToaster from "@/components/bridge/BridgeToaster";
-import BridgeEffects from "@/components/bridge/BridgeEffects";
+import NavBar from "@/components/NavBar/NavBar";
+import Footer from "@/components/Footer/Footer";
+import AppProvider from "@/components/providers/AppProvider";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+
+const geistSans = localFont({
+  src: "./fonts/GeistVF.woff",
+  variable: "--font-geist-sans",
+  weight: "100 900",
+});
+
+const geistMono = localFont({
+  src: "./fonts/GeistMonoVF.woff",
+  variable: "--font-geist-mono",
+  weight: "100 900",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://raghuls.dev"),
   title: {
-    default: "Raghul S | Founding Engineer @ Velt",
-    template: "%s | Raghul S",
+    default: "Raghul S — Founding Software Engineer @ Velt",
+    template: "%s — Raghul S",
   },
   description:
-    "Raghul S is a Founding Software Engineer at Velt, dedicated to innovation and transformation through the boundless possibilities of technology.",
+    "Raghul S is a Founding Software Engineer at Velt crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
   authors: [{ name: "Raghul S", url: "https://raghuls.dev" }],
   keywords: [
     "Raghul S",
@@ -37,16 +48,23 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://raghuls.dev",
     siteName: "Raghul S",
-    title: "Raghul S | Founding Engineer @ Velt",
+    title: "Raghul S — Founding Software Engineer @ Velt",
     description:
-      "Raghul S is a Founding Software Engineer at Velt, dedicated to innovation and transformation through the boundless possibilities of technology.",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Raghul S — Founding Engineer @ Velt" }],
+      "Founding Software Engineer at Velt building real-time collaboration, AI workflows, and distributed systems.",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Raghul S — Founding Software Engineer @ Velt",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Raghul S | Founding Engineer @ Velt",
+    title: "Raghul S — Founding Software Engineer @ Velt",
     description:
-      "Raghul S is a Founding Software Engineer at Velt, dedicated to innovation and transformation through the boundless possibilities of technology.",
+      "Founding Software Engineer at Velt building real-time collaboration, AI workflows, and distributed systems.",
     images: ["/opengraph-image"],
   },
 };
@@ -57,13 +75,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth">
-      <body className={`${fontVariables} antialiased`}>
-        <BridgeNav />
-        {children}
-        <PageVeil />
-        <BridgeToaster />
-        <BridgeEffects />
+    <html lang="en" suppressHydrationWarning>
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}
+      >
+        <AppProvider>
+          <NavBar />
+          <main className="flex-1 w-full pt-[52px]">{children}</main>
+          <Footer />
+        </AppProvider>
         <SpeedInsights />
       </body>
     </html>

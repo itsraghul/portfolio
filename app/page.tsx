@@ -1,22 +1,18 @@
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
-import WorldShell from "@/components/bridge/WorldShell";
-import Starfield from "@/components/home/Starfield";
-import BootLine from "@/components/home/BootLine";
-import HeroPanel from "@/components/home/HeroPanel";
-import StatRings from "@/components/home/StatRings";
-import DestinationPorts from "@/components/home/DestinationPorts";
-import MinorRoutes from "@/components/home/MinorRoutes";
-import HomeFooter from "@/components/home/HomeFooter";
+import HeroSection from "@/components/landing/HeroSection";
+import BentoShowcase from "@/components/landing/BentoShowcase";
+import FeaturedWork from "@/components/landing/FeaturedWork";
+import ContactCTA from "@/components/landing/ContactCTA";
 
 export const metadata: Metadata = {
-  title: "Raghul S — Founding Engineer @ Velt",
+  title: "Raghul S — Founding Software Engineer @ Velt",
   description:
-    "Raghul S is a Founding Software Engineer at Velt, dedicated to innovation and transformation through the boundless possibilities of technology.",
+    "Founding Software Engineer at Velt crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
   openGraph: {
-    title: "Raghul S — Founding Engineer @ Velt",
+    title: "Raghul S — Founding Software Engineer @ Velt",
     description:
-      "Raghul S is a Founding Software Engineer at Velt, dedicated to innovation and transformation through the boundless possibilities of technology.",
+      "Founding Software Engineer at Velt crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
     url: "https://raghuls.dev",
   },
 };
@@ -36,19 +32,14 @@ const personSchema = {
 
 export default function Home() {
   return (
-    <WorldShell world="ship">
+    <>
       <JsonLd data={personSchema} />
-      <Starfield />
-      <div className="scanlines" aria-hidden="true" />
-      <div className="vignette" aria-hidden="true" />
-      <main className="relative z-[3] mx-auto max-w-[1060px] px-7 pb-20 pt-[120px] max-[860px]:px-[18px] max-[860px]:pb-[60px] max-[860px]:pt-24">
-        <BootLine />
-        <HeroPanel />
-        <StatRings />
-        <DestinationPorts />
-        <MinorRoutes />
-      </main>
-      <HomeFooter />
-    </WorldShell>
+      <div className="w-full">
+        <HeroSection />
+        <BentoShowcase />
+        <FeaturedWork />
+        <ContactCTA />
+      </div>
+    </>
   );
 }

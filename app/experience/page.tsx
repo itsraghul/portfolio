@@ -1,18 +1,16 @@
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
-import WorldShell from "@/components/bridge/WorldShell";
-import VoyageHeader from "@/components/voyage/VoyageHeader";
-import VoyageContent from "@/components/voyage/VoyageContent";
-import HorizonSection from "@/components/voyage/HorizonSection";
+import WrappedExperience from "@/components/experience/WrappedExperience";
+import { experience } from "@/constants/experience";
 
 export const metadata: Metadata = {
-  title: "The Voyage — Experience",
+  title: "Experience — Career Wrapped",
   description:
-    "3+ years of professional software engineering experience — from founding engineer roles to building products used by thousands.",
+    "Explore Raghul S's engineering journey across Velt, Zoho, and Microsoft — presented as an interactive Spotify Wrapped story.",
   openGraph: {
-    title: "Experience — Raghul S",
+    title: "Experience — Career Wrapped · Raghul S",
     description:
-      "3+ years of professional software engineering experience — from founding engineer roles to building products used by thousands.",
+      "Explore Raghul S's engineering journey across Velt, Zoho, and Microsoft — presented as an interactive Spotify Wrapped story.",
     url: "https://raghuls.dev/experience",
   },
 };
@@ -22,21 +20,20 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: "https://raghuls.dev" },
-    { "@type": "ListItem", position: 2, name: "Experience", item: "https://raghuls.dev/experience" },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Experience",
+      item: "https://raghuls.dev/experience",
+    },
   ],
 };
 
 export default function ExperiencePage() {
   return (
-    <WorldShell world="sea">
+    <>
       <JsonLd data={breadcrumbSchema} />
-      <div className="grain" aria-hidden="true" />
-      <div className="edge-burn" aria-hidden="true" />
-      <main className="relative z-[2] mx-auto max-w-[1100px] px-7 pt-[130px]">
-        <VoyageHeader />
-        <VoyageContent />
-        <HorizonSection />
-      </main>
-    </WorldShell>
+      <WrappedExperience experiences={experience} />
+    </>
   );
 }

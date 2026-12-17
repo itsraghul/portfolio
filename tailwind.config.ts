@@ -10,12 +10,21 @@ const config: Config = {
 	theme: {
 		extend: {
 			fontFamily: {
-				rajdhani: ['var(--font-rajdhani)', 'sans-serif'],
-				'mono-tech': ['var(--font-share-tech)', 'monospace'],
-				pirata: ['var(--font-pirata)', 'serif'],
-				crimson: ['var(--font-crimson)', 'serif'],
-				pixel: ['var(--font-press-start)', 'monospace'],
-				vt: ['var(--font-vt323)', 'monospace'],
+				sans: [
+					"var(--font-geist-sans)",
+					"-apple-system",
+					"BlinkMacSystemFont",
+					"SF Pro Display",
+					"Segoe UI",
+					"Roboto",
+					"sans-serif",
+				],
+				mono: [
+					"var(--font-geist-mono)",
+					"SF Mono",
+					"Menlo",
+					"monospace",
+				],
 			},
 			colors: {
 				background: 'hsl(var(--background))',
@@ -83,10 +92,20 @@ const config: Config = {
 					from: { height: 'var(--radix-accordion-content-height)' },
 					to: { height: '0' }
 				},
+				'cursor-blink': {
+					'0%, 100%': { opacity: '1' },
+					'50%': { opacity: '0' },
+				},
+				'subtle-pulse': {
+					'0%, 100%': { opacity: '0.45', transform: 'scale(1)' },
+					'50%': { opacity: '0.7', transform: 'scale(1.04)' },
+				},
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
 				'accordion-up': 'accordion-up 0.2s ease-out',
+				'cursor-blink': 'cursor-blink 1s step-end infinite',
+				'subtle-pulse': 'subtle-pulse 8s ease-in-out infinite',
 			}
 		}
 	},
