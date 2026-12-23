@@ -2,6 +2,25 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.0] - 2026-12-23
+
+### Added
+- **Poster hero** — the name set gutter to gutter with the ink portrait looking over it. Its eyes follow the pointer, taps and keyboard focus, and clicking it repaints the site's colour.
+- **Vector portrait** — the 640 KB portrait PNG is traced into about 12 KB of layered paths, used in the hero, nav, footer, about page, story, favicon and share card.
+- **Project drawings** — one ink illustration per project, shown when its row is open.
+- **Share image on every page** — sub-pages were missing `og:image`.
+
+### Changed
+- **New design language across every page** — flat colour fields, black ink and Mona Sans replace the cards, pills, gradients and glass.
+- **Projects** are full-width rows that flood with colour on hover and open in place.
+- **Career story (`/experience`)** redrawn as one flat colour and one huge number per slide. It starts paused when reduced motion is requested, and Space now presses a focused button instead of toggling playback.
+- **Footer** is now the contact section on every page.
+- The theme follows the visitor's system setting by default instead of always starting dark.
+- Homepage first-load JavaScript is down from 160 kB to 124 kB.
+
+### Removed
+- Bento showcase, contact call-to-action and project card components, replaced by the above.
+
 ## [2.0.0.0] - 2026-12-17
 
 ### Added

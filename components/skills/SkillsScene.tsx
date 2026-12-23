@@ -3,6 +3,7 @@
 import { useState, useCallback, useMemo, useRef, useEffect, Suspense } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { OrbitControls, Stars, Line } from "@react-three/drei";
+import { FIELDS } from "@/constants/theme";
 import { useTheme } from "next-themes";
 import * as THREE from "three";
 import { skills } from "@/constants/about";
@@ -111,13 +112,11 @@ export default function SkillsScene() {
   const handleClose = useCallback(() => setSelected(null), []);
 
   return (
-    <div className="relative w-full h-full rounded-xl overflow-hidden">
+    <div className="relative w-full h-full overflow-hidden">
       <Canvas
         camera={{ position: introComplete ? [0, 3, 14] : [0, 18, 38], fov: 45 }}
         style={{
-          background: isDark
-            ? "radial-gradient(ellipse at center, #0f172a 0%, #020617 70%, #000000 100%)"
-            : "radial-gradient(ellipse at center, #f8fafc 0%, #e2e8f0 70%, #cbd5e1 100%)",
+          background: isDark ? "#000" : FIELDS.sky,
         }}
       >
         <Suspense fallback={null}>

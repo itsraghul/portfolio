@@ -1,0 +1,142 @@
+import type { ReactNode } from "react";
+import { cn } from "@/lib/utils";
+import type { ProjectGlyphName } from "@/types";
+
+/**
+ * One drawing per project, in the portrait's hand: ink outline, white fill, round ends.
+ * Shapes marked `glyph-move` get a small loop from globals.css.
+ */
+const GLYPHS: Record<ProjectGlyphName, ReactNode> = {
+  loop: (
+    <>
+      <circle cx="100" cy="100" r="52" />
+      <g className="glyph-move glyph-spin">
+        <path d="M22 100a78 78 0 0 1 138-50M178 100a78 78 0 0 1-138 50" fill="none" strokeWidth="13" />
+        <path d="M166 20v32h-32M34 180v-32h32" fill="none" strokeWidth="13" />
+      </g>
+      <path d="M90 122V74l32-8v46" fill="none" />
+      <circle cx="81" cy="122" r="10" fill="#0b0b0b" />
+      <circle cx="113" cy="113" r="10" fill="#0b0b0b" />
+    </>
+  ),
+  joystick: (
+    <>
+      <path d="M36 128h128l14 44H22z" />
+      <path d="M70 128c0-14 60-14 60 0z" fill="#0b0b0b" />
+      <g className="glyph-move glyph-tilt">
+        <path d="M100 124V66" fill="none" strokeWidth="13" />
+        <circle cx="100" cy="46" r="25" />
+        <path d="M89 41c2-5 6-8 11-8" fill="none" strokeWidth="6" />
+      </g>
+      <circle cx="146" cy="150" r="7" fill="#0b0b0b" />
+    </>
+  ),
+  padlock: (
+    <>
+      <path d="M62 92V64c0-50 76-50 76 0v28" fill="none" strokeWidth="13" />
+      <rect x="34" y="88" width="132" height="92" rx="20" />
+      <path d="M64 122h24M112 122h24" fill="none" />
+      <g className="glyph-move glyph-watch" stroke="none" fill="#0b0b0b">
+        <path d="M67 122a9 11 0 0 0 18 0zM115 122a9 11 0 0 0 18 0z" />
+      </g>
+      <path d="M88 154c8 4 17 3 24-3" fill="none" />
+    </>
+  ),
+  dice: (
+    <>
+      <g className="glyph-move glyph-tilt">
+        <rect x="34" y="26" width="84" height="84" rx="16" transform="rotate(-14 76 68)" />
+        <g fill="#0b0b0b" stroke="none">
+          <circle cx="54" cy="55" r="8" />
+          <circle cx="76" cy="68" r="8" />
+          <circle cx="98" cy="81" r="8" />
+        </g>
+      </g>
+      <rect x="88" y="98" width="78" height="78" rx="15" transform="rotate(10 127 137)" />
+      <g fill="#0b0b0b" stroke="none">
+        <circle cx="112" cy="117" r="7.5" />
+        <circle cx="148" cy="123" r="7.5" />
+        <circle cx="106" cy="151" r="7.5" />
+        <circle cx="142" cy="157" r="7.5" />
+      </g>
+    </>
+  ),
+  flow: (
+    <>
+      <path d="M68 54h64M100 54v72c0 12 8 20 20 20h12" fill="none" />
+      <rect x="14" y="28" width="56" height="52" rx="13" />
+      <rect className="glyph-move glyph-hop" x="130" y="28" width="56" height="52" rx="13" fill="#0b0b0b" />
+      <rect x="130" y="120" width="56" height="52" rx="13" />
+      <path d="M30 54h24M146 146h24" fill="none" />
+    </>
+  ),
+  bowl: (
+    <>
+      <path className="glyph-move glyph-rise" d="M74 72c-12-14 12-20 0-36M102 72c-12-14 12-20 0-36M130 72c-12-14 12-20 0-36" fill="none" />
+      <path d="M22 96h156c0 44-34 68-78 68s-78-24-78-68z" />
+      <path d="M70 178h60" fill="none" strokeWidth="13" />
+      <path d="M46 116c4 12 12 20 24 26" fill="none" strokeWidth="6" />
+    </>
+  ),
+  cross: (
+    <>
+      <path d="M76 30h48v46h46v48h-46v46H76v-46H30V76h46z" />
+      <path className="glyph-move glyph-hop" d="M44 104h28l12-24 20 48 12-24h40" fill="none" />
+    </>
+  ),
+  tent: (
+    <>
+      <path d="M100 48L26 168h148z" />
+      <path d="M100 86l-30 82h60z" fill="#0b0b0b" />
+      <path d="M100 48V20" fill="none" />
+      <path className="glyph-move glyph-tilt" d="M100 20l34 10-34 12z" />
+      <path d="M14 168h172" fill="none" />
+    </>
+  ),
+  blocks: (
+    <>
+      <path d="M46 130l54-50 54 50" fill="none" />
+      <rect x="14" y="112" width="60" height="60" rx="14" />
+      <rect x="126" y="112" width="60" height="60" rx="14" />
+      <rect className="glyph-move glyph-hop" x="70" y="40" width="60" height="60" rx="14" fill="#0b0b0b" />
+      <path d="M34 142h20M146 142h20" fill="none" />
+    </>
+  ),
+  question: (
+    <>
+      <path d="M46 26h108c16 0 26 10 26 26v66c0 16-10 26-26 26H98l-38 34v-34H46c-16 0-26-10-26-26V52c0-16 10-26 26-26z" />
+      <path d="M80 68c2-26 42-24 40 0-1 14-20 14-20 30" fill="none" strokeWidth="12" />
+      <circle className="glyph-move glyph-hop" cx="100" cy="118" r="7.5" fill="#0b0b0b" stroke="none" />
+    </>
+  ),
+  planet: (
+    <>
+      <circle cx="100" cy="104" r="52" />
+      <path d="M70 84c8-12 20-18 32-18" fill="none" strokeWidth="6" />
+      <path d="M52 122C6 160 62 158 118 120s76-78 28-62" fill="none" />
+      <path className="glyph-move glyph-hop" d="M44 26l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" strokeWidth="7" />
+    </>
+  ),
+};
+
+interface ProjectGlyphProps {
+  name: ProjectGlyphName;
+  className?: string;
+}
+
+export default function ProjectGlyph({ name, className }: ProjectGlyphProps) {
+  return (
+    <svg
+      viewBox="0 0 200 200"
+      aria-hidden="true"
+      fill="#fff"
+      stroke="#0b0b0b"
+      strokeWidth={9}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={cn("block h-auto overflow-visible", className)}
+    >
+      {GLYPHS[name]}
+    </svg>
+  );
+}

@@ -13,10 +13,12 @@ Personal portfolio site for Raghul S. Built with Next.js 14, TypeScript, Tailwin
 - `app/` — Next.js App Router pages (home, experience, projects, about, others)
 - `components/` — React components
   - `ui/` — Shadcn/UI components (do not edit manually; use `npx shadcn@latest add <component>`)
-  - `landing/` — Landing page sections (HeroSection, StatsBar, FeaturedWork, QuickLinks)
+  - `landing/` — Landing page sections (HeroSection, HeroPortrait, FeaturedWork, ExperienceBrief)
+  - `portrait/` — The ink portrait whose eyes follow the pointer
+  - `projects/` — Project accordion rows and their drawings
   - `skills/` — 3D skills scene and fallback components
-  - `experience/` — Experience timeline components
-  - Custom: NavBar, Footer, ProjectCard, ResumeButton, ThemeToggle
+  - `experience/` — Career story (`slides/`) and list view
+  - Custom: NavBar, Footer (contact), TextToggle, ThemeToggle
 - `constants/` — All static data (projects, experience entries, skills). No API/database.
 - `types/` — TypeScript type definitions
 - `lib/utils.ts` — `cn()` helper (clsx + tailwind-merge) and `openLink()`
@@ -59,7 +61,12 @@ Personal portfolio site for Raghul S. Built with Next.js 14, TypeScript, Tailwin
 - **Components**: Pages are server components by default; add `"use client"` only when needed
 - **Shadcn/UI**: New York style, Zinc base color, RSC enabled. Config in `components.json`.
 - **Icons**: Use `lucide-react`
-- **Fonts**: Geist Sans (default) and Geist Mono (monospace), loaded locally in `app/fonts/`
+- **Fonts**: Mona Sans variable (default; weight and width axes) and Geist Mono (terminal), loaded locally in `app/fonts/`
+- **Design language**: flat colour fields, black ink, one typeface, no cards, pills, gradients or shadows.
+  - Colours come from `FIELDS` in `constants/theme.ts`. Text on a field is always `text-ink`, in both themes.
+  - `bg-field` is the site colour (`--field`); clicking the hero portrait changes it.
+  - Shared classes in `globals.css`: `.band` (gutter), `.display`, `.title`, `.ink-link`, `.flood`, `.fold`.
+  - New projects need a `field` colour and a `glyph` drawing (`components/projects/ProjectGlyph.tsx`).
 - **Animations**: Use framer-motion for scroll/interaction animations. CSS keyframes for perpetual background effects.
 - **3D**: Use @react-three/fiber + @react-three/drei for Three.js scenes. Always dynamic import with `ssr: false`.
 

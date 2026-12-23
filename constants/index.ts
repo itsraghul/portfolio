@@ -5,12 +5,19 @@ export const SOCIAL_LINKS = {
   VELT: "https://velt.dev",
 } as const;
 
+/** A page that sets its own openGraph block replaces the site-wide one, so it must repeat this. */
+export const SHARE_IMAGES = [
+  { url: "/opengraph-image", width: 1200, height: 630, alt: "Raghul S, founding engineer at Velt" },
+];
+
 export const HOMEPAGE_INFO = {
   GREETING: "Founding Software Engineer @ Velt",
   NAME_INFO: "Raghul S",
   HEADLINE: "Engineering systems that feel effortless.",
   BASIC_DESC:
     "Founding Software Engineer crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
+  INTRO:
+    "Founding engineer at Velt, building real-time collaboration, workflow automation and the backends behind them.",
   ROLE: "Founding Software Engineer @ Velt",
   TAGLINE: "Precision in every system. Simplicity in every interface.",
   CTA_PRIMARY: { label: "Experience Wrapped", href: "/experience" },
