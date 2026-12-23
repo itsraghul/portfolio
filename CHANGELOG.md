@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.1] - 2026-12-23
+
+### Removed
+- **Code left over from earlier designs** — 42 files no page could reach: the homepage mini-games, the scroll timeline, the custom cursor, the building banner and the old landing sections, with the constants and animation presets only they used. Nothing changes on the site.
+- Three npm packages nothing imported: `@hookform/resolvers`, `date-fns` and `zod`.
+
 ## [3.0.0.0] - 2026-12-23
 
 ### Added

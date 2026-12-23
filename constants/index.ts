@@ -31,12 +31,6 @@ export const FEATURED_STATS = [
   { value: 11, suffix: "+", label: "Products Built", detail: "Web, security, arcade & developer tools" },
 ] as const;
 
-export const CURRENTLY_BUILDING = {
-  text: "Real-time collaboration & AI-powered workflow automation at Velt",
-  link: "https://velt.dev",
-  active: true,
-} as const;
-
 export const ENGINEERING_PRINCIPLES = [
   {
     index: "01",
