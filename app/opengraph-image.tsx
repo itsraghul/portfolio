@@ -1,11 +1,22 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
+import { PORTRAIT_FACE, PORTRAIT_HALFTONE, PORTRAIT_INK } from "@/constants/portrait";
+import { FIELDS } from "@/constants/theme";
 
-export const runtime = "edge";
-export const alt = "Raghul S — Founding Engineer @ Velt";
+export const alt = "Raghul S, founding engineer at Velt";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-export default function OgImage() {
+const INK = "#0b0b0b";
+
+const portrait = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="270 262 1064 1024"><g fill="#fff" fill-rule="evenodd"><path d="${PORTRAIT_FACE}"/></g><g fill="${INK}" fill-rule="evenodd"><path d="${PORTRAIT_INK}"/><path d="${PORTRAIT_HALFTONE}"/><path d="M653 890a22 26 0 0 0 46 0zM846 887a22 26 0 0 0 46 0z"/></g><path d="M638 885l76 2M836 884l70-2" stroke="${INK}" stroke-width="17" stroke-linecap="round"/></svg>`;
+
+/** The hero poster as a share card: the name, with the portrait looking over it. */
+export default async function OgImage() {
+  // Subset of Mona Sans that holds only the letters used below.
+  const font = await readFile(join(process.cwd(), "app/fonts/MonaSans-og.ttf"));
+
   return new ImageResponse(
     (
       <div
@@ -13,93 +24,41 @@ export default function OgImage() {
           width: "100%",
           height: "100%",
           display: "flex",
-          flexDirection: "column",
-          alignItems: "center",
-          justifyContent: "center",
-          backgroundColor: "#09090b",
-          fontFamily: "monospace",
+          position: "relative",
+          backgroundColor: FIELDS.vermilion,
+          color: INK,
+          fontFamily: "Mona Sans",
         }}
       >
-        {/* Subtle grid pattern */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          alt=""
+          width={478}
+          height={460}
+          src={`data:image/svg+xml;base64,${Buffer.from(portrait).toString("base64")}`}
+          style={{ position: "absolute", left: 361, top: 36 }}
+        />
+        <div style={{ position: "absolute", left: 40, top: 262, display: "flex", fontSize: 32, letterSpacing: "-0.02em" }}>
+          Founding
+        </div>
+        <div style={{ position: "absolute", left: 40, top: 300, display: "flex", fontSize: 32, letterSpacing: "-0.02em" }}>
+          engineer at Velt
+        </div>
         <div
           style={{
             position: "absolute",
-            inset: 0,
-            backgroundImage:
-              "linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)",
-            backgroundSize: "60px 60px",
-          }}
-        />
-
-        {/* Accent glow */}
-        <div
-          style={{
-            position: "absolute",
-            width: 600,
-            height: 300,
-            borderRadius: "50%",
-            background: "radial-gradient(ellipse, rgba(255,255,255,0.06) 0%, transparent 70%)",
-            top: "50%",
-            left: "50%",
-            transform: "translate(-50%, -50%)",
-          }}
-        />
-
-        <div
-          style={{
+            left: 23,
+            bottom: 20,
             display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            gap: 16,
-            zIndex: 1,
+            fontSize: 268,
+            lineHeight: 0.8,
+            letterSpacing: "-0.03em",
           }}
         >
-          <p
-            style={{
-              fontSize: 18,
-              color: "rgba(255,255,255,0.4)",
-              letterSpacing: "0.2em",
-              textTransform: "uppercase",
-              margin: 0,
-            }}
-          >
-            raghuls.dev
-          </p>
-
-          <h1
-            style={{
-              fontSize: 80,
-              fontWeight: 700,
-              color: "#ffffff",
-              margin: 0,
-              letterSpacing: "-0.02em",
-            }}
-          >
-            Raghul S
-          </h1>
-
-          <div
-            style={{
-              width: 80,
-              height: 3,
-              background: "linear-gradient(90deg, rgba(255,255,255,0.6), rgba(255,255,255,0.1))",
-              borderRadius: 9999,
-            }}
-          />
-
-          <p
-            style={{
-              fontSize: 28,
-              color: "rgba(255,255,255,0.6)",
-              margin: 0,
-              letterSpacing: "0.02em",
-            }}
-          >
-            Founding Engineer @ Velt
-          </p>
+          RAGHUL
         </div>
       </div>
     ),
-    { ...size }
+    { ...size, fonts: [{ name: "Mona Sans", data: font, weight: 800 }] }
   );
 }

@@ -6,6 +6,8 @@ import { Project } from "@/types";
 export const PROJECTS: Project[] = [
   {
     name: "Thirumba (திரும்ப) — Loop the part of a song you love",
+    field: "marigold",
+    glyph: "loop",
     stack: "React | TypeScript | Supabase | Spotify Web API",
     description:
       "Thirumba, Tamil for \"again\", repeats any part of a song playing on your Spotify. Drag A and B over the bit you love and it loops seamlessly across phone, computer, or speaker without copying audio. Syncs saved loops across devices, visualizes a personal replay heatmap, and includes an opt-in server looper that keeps playing with the screen off.",
@@ -23,6 +25,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "Coin-Op Corner — Retro Arcade Games in the Browser",
+    field: "sky",
+    glyph: "joystick",
     stack: "JavaScript | HTML5 Canvas | Web Audio API",
     description:
       "A browser arcade of ten original games across classic genres—from a pseudo-3D motorbike racer and carnival shooting gallery to top-down tank defence and maze chase. Every game renders hand-authored pixel art to a half-resolution framebuffer and synthesizes all sound effects at runtime with zero external assets, dependencies, or build step.",
@@ -38,6 +42,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "lockwarden — npm Supply-Chain Security CLI",
+    field: "lilac",
+    glyph: "padlock",
     stack: "TypeScript | Node.js | SARIF | SLSA Provenance",
     description:
       "An open-source, local-first CLI that audits what an npm dependency tree can execute—install scripts, native build hooks, AI-agent hooks, and IDE tasks—for day-zero supply-chain triage directly from lockfiles. Features PR delta-scoring, tarball/Docker vendored scanning, --offline airgapped mode, SARIF GitHub Security output, and 270+ tests.",
@@ -54,6 +60,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "Mock Data — Realistic Fake Data Generator",
+    field: "pink",
+    glyph: "dice",
     stack: "Next.js | Faker.js | TailwindCSS",
     description:
       "A fast, customizable mock data platform built for developers and QA teams. Supports 26 categories, 200+ unique data types, and generation across 43 languages for realistic API testing and prototyping.",
@@ -69,6 +77,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "DataForge — AI Web-Scraping Workflows",
+    field: "leaf",
+    glyph: "flow",
     stack: "Next.js | Puppeteer | Prisma | OpenAI",
     description:
       "An ML dataset builder powered by configurable web-scraping workflows. Uses OpenAI for intelligent selector extraction, cron-based scheduling, and webhook delivery to automate dataset collection.",
@@ -84,6 +94,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "Hearty Foods — Full-Stack Food Delivery",
+    field: "marigold",
+    glyph: "bowl",
     stack: "Next.js | MongoDB | Cloudinary | PayPal API",
     description:
       "An end-to-end food ordering and delivery platform featuring customer order tracking, cash and PayPal checkout, JWT authentication, and an owner dashboard for menu management and revenue analytics.",
@@ -99,6 +111,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "MediNet — Decentralized Medical Network",
+    field: "sky",
+    glyph: "cross",
     stack: "Next.js | Ethereum | Web3 | IPFS",
     description:
       "A decentralized healthcare platform giving patients ownership of their medical records while enabling doctors to collaborate across verified networks with IPFS-backed file sharing.",
@@ -114,6 +128,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "CampFund — Decentralized Crowdfunding",
+    field: "leaf",
+    glyph: "tent",
     stack: "Next.js | Ethereum | Solidity | Azure",
     description:
       "A transparent public crowdfunding platform backed by Ethereum smart contracts. Contributors approve every spending request on-chain to prevent misuse, paired with an Azure Bot for support.",
@@ -129,6 +145,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "RS Blockchain — Miniature Blockchain",
+    field: "lilac",
+    glyph: "blocks",
     stack: "JavaScript | Redis",
     description:
       "A lightweight blockchain implementation built from scratch in JavaScript, leveraging a Redis pub-sub architecture for peer-to-peer transaction broadcasting and block mining.",
@@ -142,6 +160,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "TriviaWebApp — Interactive Quiz App",
+    field: "pink",
+    glyph: "question",
     stack: "JavaScript | HTML | CSS",
     description:
       "A crisp, lightweight trivia application serving randomized questions with instant feedback and persistent browser-storage high score tracking.",
@@ -156,6 +176,8 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "Cosmic Breakout — Endless Runner",
+    field: "sky",
+    glyph: "planet",
     stack: "GDevelop5",
     description:
       "A fast-paced endless runner mobile game built for Android using GDevelop5.",

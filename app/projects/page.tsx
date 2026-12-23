@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ProjectsContent from "@/components/projects/ProjectsContent";
 import JsonLd from "@/components/JsonLd";
+import { SHARE_IMAGES } from "@/constants";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "11+ projects built across web, security CLI, arcade games, blockchain, and developer tools by Raghul S — Founding Engineer at Velt.",
     url: "https://raghuls.dev/projects",
+    images: SHARE_IMAGES,
   },
 };
 

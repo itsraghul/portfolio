@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
 import HeroSection from "@/components/landing/HeroSection";
-import BentoShowcase from "@/components/landing/BentoShowcase";
 import FeaturedWork from "@/components/landing/FeaturedWork";
-import ContactCTA from "@/components/landing/ContactCTA";
+import ExperienceBrief from "@/components/landing/ExperienceBrief";
 
 export const metadata: Metadata = {
   title: "Raghul S — Founding Software Engineer @ Velt",
@@ -34,12 +33,9 @@ export default function Home() {
   return (
     <>
       <JsonLd data={personSchema} />
-      <div className="w-full">
-        <HeroSection />
-        <BentoShowcase />
-        <FeaturedWork />
-        <ContactCTA />
-      </div>
+      <HeroSection />
+      <FeaturedWork />
+      <ExperienceBrief />
     </>
   );
 }

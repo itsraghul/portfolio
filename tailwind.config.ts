@@ -2,6 +2,7 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
 	darkMode: ["class"],
+	future: { hoverOnlyWhenSupported: true },
 	content: [
 		"./pages/**/*.{js,ts,jsx,tsx,mdx}",
 		"./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -11,10 +12,9 @@ const config: Config = {
 		extend: {
 			fontFamily: {
 				sans: [
-					"var(--font-geist-sans)",
+					"var(--font-mona-sans)",
 					"-apple-system",
 					"BlinkMacSystemFont",
-					"SF Pro Display",
 					"Segoe UI",
 					"Roboto",
 					"sans-serif",
@@ -27,6 +27,9 @@ const config: Config = {
 				],
 			},
 			colors: {
+				// Ink and field do not change with the theme: ink always sits on a field.
+				ink: '#0b0b0b',
+				field: 'var(--field)',
 				background: 'hsl(var(--background))',
 				foreground: 'hsl(var(--foreground))',
 				card: {
@@ -77,6 +80,9 @@ const config: Config = {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				}
+			},
+			transitionTimingFunction: {
+				soft: 'var(--ease-out)',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

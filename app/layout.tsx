@@ -4,18 +4,21 @@ import "./globals.css";
 import NavBar from "@/components/NavBar/NavBar";
 import Footer from "@/components/Footer/Footer";
 import AppProvider from "@/components/providers/AppProvider";
+import { SHARE_IMAGES } from "@/constants";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
-const geistSans = localFont({
-  src: "./fonts/GeistVF.woff",
-  variable: "--font-geist-sans",
-  weight: "100 900",
+const monaSans = localFont({
+  src: "./fonts/MonaSansVF.woff2",
+  variable: "--font-mona-sans",
+  weight: "200 900",
+  declarations: [{ prop: "font-stretch", value: "75% 125%" }],
 });
 
 const geistMono = localFont({
   src: "./fonts/GeistMonoVF.woff",
   variable: "--font-geist-mono",
   weight: "100 900",
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -39,10 +42,6 @@ export const metadata: Metadata = {
     "portfolio",
   ],
   robots: { index: true, follow: true },
-  icons: {
-    icon: "/images/PortfolioLogo.png",
-    apple: "/images/PortfolioLogo.png",
-  },
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -51,14 +50,7 @@ export const metadata: Metadata = {
     title: "Raghul S — Founding Software Engineer @ Velt",
     description:
       "Founding Software Engineer at Velt building real-time collaboration, AI workflows, and distributed systems.",
-    images: [
-      {
-        url: "/opengraph-image",
-        width: 1200,
-        height: 630,
-        alt: "Raghul S — Founding Software Engineer @ Velt",
-      },
-    ],
+    images: SHARE_IMAGES,
   },
   twitter: {
     card: "summary_large_image",
@@ -77,11 +69,11 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}
+        className={`${monaSans.variable} ${geistMono.variable} flex flex-col min-h-screen`}
       >
         <AppProvider>
           <NavBar />
-          <main className="flex-1 w-full pt-[52px]">{children}</main>
+          <main className="flex-1 w-full pt-[var(--nav-h)]">{children}</main>
           <Footer />
         </AppProvider>
         <SpeedInsights />

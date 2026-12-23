@@ -1,52 +1,54 @@
-"use client";
+import { cn } from "@/lib/utils";
+
+const SLIDE_SECONDS = 8.5;
 
 interface WrappedProgressBarProps {
-  total: number;
-  currentIndex: number;
-  progress: number; // 0 to 100 for current slide
   labels: string[];
+  currentIndex: number;
+  isPaused: boolean;
+  isLast: boolean;
   onSelect: (index: number) => void;
+  /** Called when the current slide's time runs out. */
+  onElapsed: () => void;
 }
 
+/** Story segments. The current one's fill animation is also the slide timer. */
 export default function WrappedProgressBar({
-  total,
-  currentIndex,
-  progress,
   labels,
+  currentIndex,
+  isPaused,
+  isLast,
   onSelect,
+  onElapsed,
 }: WrappedProgressBarProps) {
   return (
-    <div
-      className="flex items-center gap-1.5 sm:gap-2 w-full"
-      role="tablist"
-      aria-label="Career Wrapped chapters"
-    >
-      {Array.from({ length: total }).map((_, idx) => {
-        const fillWidth =
-          idx < currentIndex ? 100 : idx === currentIndex ? progress : 0;
-
-        return (
-          <button
-            key={idx}
-            type="button"
-            role="tab"
-            aria-selected={idx === currentIndex}
-            aria-label={`Jump to slide ${idx + 1}: ${labels[idx] ?? ""}`}
-            onClick={(e) => {
-              e.stopPropagation();
-              onSelect(idx);
-            }}
-            className="group relative flex-1 py-2.5 focus:outline-none"
-          >
-            <div className="h-[3px] w-full rounded-full bg-white/20 overflow-hidden group-hover:bg-white/30 transition-colors">
-              <div
-                className="h-full rounded-full bg-white transition-[width] duration-75 ease-linear"
-                style={{ width: `${fillWidth}%` }}
-              />
-            </div>
-          </button>
-        );
-      })}
+    <div className="flex w-full items-center gap-1.5" role="group" aria-label="Story slides">
+      {labels.map((label, i) => (
+        <button
+          key={`${label}-${i}`}
+          type="button"
+          onClick={() => onSelect(i)}
+          aria-current={i === currentIndex}
+          aria-label={`Slide ${i + 1}: ${label}`}
+          className="group flex h-11 flex-1 items-center"
+        >
+          <span className="block h-1 w-full overflow-hidden bg-ink/25 transition-[height] group-hover:h-2">
+            <span
+              key={i === currentIndex ? "current" : "idle"}
+              onAnimationEnd={onElapsed}
+              className={cn("block h-full origin-left bg-ink", i > currentIndex && "scale-x-0")}
+              style={
+                i === currentIndex && !isLast
+                  ? {
+                      animation: `story-progress ${SLIDE_SECONDS}s linear both`,
+                      animationPlayState: isPaused ? "paused" : "running",
+                    }
+                  : undefined
+              }
+            />
+          </span>
+        </button>
+      ))}
     </div>
   );
 }

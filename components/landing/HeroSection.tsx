@@ -1,95 +1,51 @@
-"use client";
-
-import { motion } from "framer-motion";
+import type { CSSProperties } from "react";
 import Link from "next/link";
-import { ArrowRightIcon, ArrowUpRightIcon, SparklesIcon } from "lucide-react";
-import { HOMEPAGE_INFO, SOCIAL_LINKS } from "@/constants";
-import { fadeInUp, staggerContainer, DEFAULT_TRANSITION } from "@/lib/animations";
+import { ArrowDownIcon, ArrowRightIcon } from "lucide-react";
+import HeroPortrait from "@/components/landing/HeroPortrait";
+import { HOMEPAGE_INFO } from "@/constants";
+
+const LETTERS = Array.from("RAGHUL");
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-[calc(100svh-52px)] flex items-center justify-center overflow-hidden px-5 sm:px-8">
-      {/* Subtle Apple-style studio top light */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 -top-40 h-[520px] -z-10 opacity-70 dark:opacity-50"
-        style={{
-          background:
-            "radial-gradient(ellipse 65% 55% at 50% 0%, hsl(var(--foreground) / 0.08), transparent 72%)",
-        }}
-      />
-
-      <motion.div
-        className="max-w-4xl mx-auto text-center py-24 sm:py-32"
-        variants={staggerContainer}
-        initial="hidden"
-        animate="visible"
-      >
-        {/* Subtle live status pill */}
-        <motion.div
-          variants={fadeInUp}
-          transition={DEFAULT_TRANSITION}
-          className="mb-8 flex justify-center"
-        >
-          <a
-            href={SOCIAL_LINKS.VELT}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-border/80 bg-card/70 backdrop-blur-md text-[12px] text-muted-foreground hover:text-foreground hover:border-foreground/20 transition-all"
+    <section className="hero relative overflow-hidden bg-field text-ink transition-colors duration-500">
+      <div className="flex h-full flex-col justify-end">
+        {/* Overlaps the head's box on wide screens, so it must not swallow clicks meant for the head. */}
+        <div className="hero-copy band pointer-events-none z-10 flex shrink-0 flex-wrap items-end gap-x-10 gap-y-3 pt-2 min-[1200px]:justify-between">
+          <p className="max-w-[15em] text-pretty text-[clamp(21px,5.9vw,26px)] font-medium leading-[1.2] tracking-[-0.02em] sm:max-w-[22em] min-[1200px]:max-w-[15em] min-[1200px]:text-[clamp(22px,1.75vw,32px)]">
+            {HOMEPAGE_INFO.INTRO}
+          </p>
+          <nav
+            aria-label="Start here"
+            className="pointer-events-auto flex flex-wrap gap-x-6 gap-y-2 text-[clamp(15px,4.3vw,17px)] font-semibold min-[1200px]:flex-col min-[1200px]:items-end"
           >
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+            <a href="#work" className="ink-link inline-flex items-center gap-1.5">
+              See the work
+              <ArrowDownIcon className="h-[18px] w-[18px]" strokeWidth={2.5} aria-hidden="true" />
+            </a>
+            <Link href="/experience" className="ink-link inline-flex items-center gap-1.5">
+              My career as a story
+              <ArrowRightIcon className="h-[18px] w-[18px]" strokeWidth={2.5} aria-hidden="true" />
+            </Link>
+          </nav>
+        </div>
+
+        <div className="hero-region relative w-full">
+          <HeroPortrait />
+        </div>
+      </div>
+
+      {/* In front of the head, which comes up from behind it. */}
+      <h1 className="hero-name pointer-events-none absolute bottom-[var(--gutter)] left-[var(--gutter)] whitespace-nowrap">
+        <span className="sr-only">{HOMEPAGE_INFO.NAME_INFO}</span>
+        <span aria-hidden="true">
+          {LETTERS.map((letter, i) => (
+            <span key={i} className="hero-letter" style={{ "--i": i } as CSSProperties}>
+              {letter}
             </span>
-            <span>{HOMEPAGE_INFO.ROLE}</span>
-            <ArrowUpRightIcon className="w-3.5 h-3.5 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-          </a>
-        </motion.div>
-
-        {/* Monumental Apple display heading */}
-        <motion.h1
-          variants={fadeInUp}
-          transition={DEFAULT_TRANSITION}
-          className="display-heading text-5xl sm:text-7xl lg:text-[84px] text-foreground text-balance mb-6"
-        >
-          {HOMEPAGE_INFO.NAME_INFO}.
-          <span className="block mt-1 sm:mt-2 bg-gradient-to-b from-foreground/85 via-foreground/60 to-foreground/35 bg-clip-text text-transparent">
-            {HOMEPAGE_INFO.HEADLINE}
-          </span>
-        </motion.h1>
-
-        {/* Subheadline */}
-        <motion.p
-          variants={fadeInUp}
-          transition={DEFAULT_TRANSITION}
-          className="text-[17px] sm:text-[19px] leading-relaxed text-muted-foreground max-w-2xl mx-auto text-balance mb-10 font-normal"
-        >
-          {HOMEPAGE_INFO.BASIC_DESC}
-        </motion.p>
-
-        {/* Clean pill CTAs */}
-        <motion.div
-          variants={fadeInUp}
-          transition={DEFAULT_TRANSITION}
-          className="flex flex-col sm:flex-row items-center justify-center gap-3.5"
-        >
-          <Link
-            href={HOMEPAGE_INFO.CTA_PRIMARY.href}
-            className="group inline-flex items-center justify-center gap-2 h-12 px-7 rounded-full bg-foreground text-background text-[14px] font-medium tracking-[-0.01em] hover:opacity-90 transition-all shadow-sm w-full sm:w-auto"
-          >
-            <SparklesIcon className="w-4 h-4 opacity-80" />
-            <span>{HOMEPAGE_INFO.CTA_PRIMARY.label}</span>
-            <ArrowRightIcon className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-          </Link>
-
-          <Link
-            href={HOMEPAGE_INFO.CTA_SECONDARY.href}
-            className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-full border border-border/80 bg-card/60 backdrop-blur-md text-foreground text-[14px] font-medium tracking-[-0.01em] hover:bg-secondary/80 hover:border-foreground/20 transition-all w-full sm:w-auto"
-          >
-            <span>{HOMEPAGE_INFO.CTA_SECONDARY.label}</span>
-          </Link>
-        </motion.div>
-      </motion.div>
+          ))}
+        </span>
+      </h1>
     </section>
   );
 }

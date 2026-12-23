@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import SkillsContent from "@/components/skills/SkillsContent";
 import JsonLd from "@/components/JsonLd";
+import { SHARE_IMAGES } from "@/constants";
 
 export const metadata: Metadata = {
   title: "Skills",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "Raghul S's technical skills across 12+ technologies — React, Next.js, TypeScript, Node.js, blockchain, and more.",
     url: "https://raghuls.dev/skills",
+    images: SHARE_IMAGES,
   },
 };
 

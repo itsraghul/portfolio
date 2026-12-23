@@ -1,3 +1,5 @@
+import type { FieldName } from "@/constants/theme";
+
 export interface ExperienceLink {
   label: string;
   url: string;
@@ -25,6 +27,8 @@ export interface Experience {
   logo?: string;
   date: string;
   color: string;
+  /** Colour field used for this chapter of the story. */
+  field: FieldName;
   wrapped: ExperienceWrappedMeta;
 }
 
@@ -49,6 +53,7 @@ export const experience: Experience[] = [
     logo: "/images/logos/velt.svg",
     date: "March 2025 – Present",
     color: "#6366f1",
+    field: "lilac",
     wrapped: {
       eraLabel: "CURRENT ERA · CHAPTER 01",
       headline: "Building real-time collaboration & AI workflows from the ground up.",
@@ -79,6 +84,7 @@ export const experience: Experience[] = [
     logo: "/images/logos/zoho.svg",
     date: "June 2023 – March 2025",
     color: "#ef4444",
+    field: "pink",
     wrapped: {
       eraLabel: "THE SCALE ERA · CHAPTER 02",
       headline: "Slashing server load and elevating enterprise UX at scale.",
@@ -108,6 +114,7 @@ export const experience: Experience[] = [
     ],
     logo: "/images/logos/zoho.svg",
     color: "#f59e0b",
+    field: "leaf",
     wrapped: {
       eraLabel: "THE CRAFT ERA · CHAPTER 03",
       headline: "Turning legacy complexity into clean architecture and faster teams.",
@@ -131,6 +138,7 @@ export const experience: Experience[] = [
     date: "Oct 2021 – Mar 2022",
     links: [],
     color: "#3b82f6",
+    field: "sky",
     wrapped: {
       eraLabel: "THE ORIGIN · CHAPTER 04",
       headline: "Where cloud-native thinking and conversational AI first sparked.",
