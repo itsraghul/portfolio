@@ -12,7 +12,7 @@ Personal portfolio site for Raghul S. Built with Next.js 14, TypeScript, Tailwin
 
 - `app/` — Next.js App Router pages (home, experience, projects, about, others)
 - `components/` — React components
-  - `ui/` — Shadcn/UI components (do not edit manually; use `npx shadcn@latest add <component>`)
+  - `ui/` — Shadcn/UI components (none installed; add one with `npx shadcn@latest add <component>` and do not edit it manually)
   - `landing/` — Landing page sections (HeroSection, HeroPortrait, FeaturedWork, ExperienceBrief)
   - `portrait/` — The ink portrait whose eyes follow the pointer
   - `projects/` — Project accordion rows and their drawings

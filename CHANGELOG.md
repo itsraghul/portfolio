@@ -6,7 +6,9 @@ All notable changes to this project will be documented in this file.
 
 ### Removed
 - **Code left over from earlier designs** — 42 files no page could reach: the homepage mini-games, the scroll timeline, the custom cursor, the building banner and the old landing sections, with the constants and animation presets only they used. Nothing changes on the site.
-- Three npm packages nothing imported: `@hookform/resolvers`, `date-fns` and `zod`.
+- **Unused Shadcn components** — all 48, with the two hooks only they used. `npx shadcn@latest add <component>` brings one back.
+- 40 npm packages nothing imports any more, including Radix, Recharts and `zod`.
+- The three old `PortfolioLogo` images.
 
 ## [3.0.0.0] - 2026-12-23
 
