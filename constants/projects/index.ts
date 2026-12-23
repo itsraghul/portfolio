@@ -6,7 +6,7 @@ import { Project } from "@/types";
 export const PROJECTS: Project[] = [
   {
     name: "Font hacks — Fonts that redraw what you type",
-    field: "leaf",
+    field: "lilac",
     glyph: "signboard",
     stack: "OpenType | fontTools | HarfBuzz | Playwright",
     description:
@@ -14,6 +14,7 @@ export const PROJECTS: Project[] = [
     githubLink: "",
     websiteLink: "https://fonthacks.xyz",
     category: "tools",
+    featured: true,
     latest: true,
     techDescriptions: {
       OpenType: "Substitution rules that redraw the text",
@@ -85,7 +86,6 @@ export const PROJECTS: Project[] = [
     githubLink: "",
     websiteLink: "https://www.mock-data.com",
     category: "web",
-    featured: true,
     techDescriptions: {
       "Next.js": "App Router, API routes & SSR",
       "Faker.js": "200+ data types across 43 locales",
