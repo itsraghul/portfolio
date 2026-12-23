@@ -1,6 +1,7 @@
 import type { FieldName } from "@/constants/theme";
 
 export type ProjectGlyphName =
+  | "signboard"
   | "loop"
   | "joystick"
   | "padlock"

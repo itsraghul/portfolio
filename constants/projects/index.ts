@@ -5,6 +5,24 @@ import { Project } from "@/types";
  */
 export const PROJECTS: Project[] = [
   {
+    name: "Font hacks — Fonts that redraw what you type",
+    field: "leaf",
+    glyph: "signboard",
+    stack: "OpenType | fontTools | HarfBuzz | Playwright",
+    description:
+      "Type Tamil in English letters and read it in Tamil script: vanakkam is drawn as வணக்கம், while copy and search still get the letters you typed. Rules inside each of the 16 fonts do the work, with no JavaScript. Others in the set colour Markdown and diffs, work out 12+30=, or draw an abacus. It grew out of taking apart Geist Mono Highlight, Shu Ding's font that colours code.",
+    githubLink: "",
+    websiteLink: "https://fonthacks.xyz",
+    category: "tools",
+    latest: true,
+    techDescriptions: {
+      OpenType: "Substitution rules that redraw the text",
+      fontTools: "Python scripts that build every font",
+      HarfBuzz: "Tests each font's output against a reference",
+      Playwright: "Browser checks in Chrome, Firefox & WebKit",
+    },
+  },
+  {
     name: "Thirumba (திரும்ப) — Loop the part of a song you love",
     field: "marigold",
     glyph: "loop",
@@ -15,7 +33,6 @@ export const PROJECTS: Project[] = [
     websiteLink: "https://thirumba.vercel.app",
     category: "web",
     featured: true,
-    latest: true,
     techDescriptions: {
       React: "Installable PWA with a canvas timeline",
       TypeScript: "Latency-aware A–B loop engine",

@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.2] - 2026-12-24
+
+### Added
+- **New project: Font hacks** — fonts that redraw what you type, such as Tamil typed in English letters and read in Tamil script. It sits first on the projects page as the newest project, with its own drawing and a link to the live site.
+
 ## [3.0.0.1] - 2026-12-23
 
 ### Removed
