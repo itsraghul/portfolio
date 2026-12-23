@@ -7,6 +7,19 @@ import type { ProjectGlyphName } from "@/types";
  * Shapes marked `glyph-move` get a small loop from globals.css.
  */
 const GLYPHS: Record<ProjectGlyphName, ReactNode> = {
+  signboard: (
+    <>
+      <path d="M42 120v60M158 120v60" fill="none" />
+      <rect x="16" y="14" width="168" height="106" rx="18" />
+      <path d="M84 47c0-8 7-12 15-12 17 0 29 13 29 31 0 19-17 31-38 31-20 0-34-9-34-19 0-5 3-8 9-8h79M144 36v61" fill="none" />
+      <circle cx="95" cy="47" r="11" />
+      <g className="glyph-move glyph-hop">
+        <rect x="74" y="140" width="52" height="46" rx="13" fill="#0b0b0b" />
+        <circle cx="98" cy="163" r="8" fill="none" stroke="#fff" strokeWidth="6" />
+        <path d="M108 154v18" fill="none" stroke="#fff" strokeWidth="6" />
+      </g>
+    </>
+  ),
   loop: (
     <>
       <circle cx="100" cy="100" r="52" />
