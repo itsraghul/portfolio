@@ -24,7 +24,7 @@ export default function Footer() {
         </span>
       </a>
 
-      <div className="mt-16 grid min-h-[210px] content-end gap-y-5 pb-[var(--gutter)] pr-[46%] text-[16px] font-semibold sm:mt-20 sm:min-h-[240px] sm:pr-[38%]">
+      <div className="mt-16 grid min-h-[210px] content-end gap-y-5 pb-[var(--gutter)] pr-[164px] text-[16px] font-semibold sm:mt-20 sm:min-h-[240px] sm:pr-[38%]">
         <div className="flex flex-wrap gap-x-6 gap-y-2">
           <a href={SOCIAL_LINKS.LINKEDIN} target="_blank" rel="noopener noreferrer" className="ink-link">
             LinkedIn
@@ -33,7 +33,7 @@ export default function Footer() {
             GitHub
           </a>
         </div>
-        <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2">
+        <nav aria-label="Footer" className="grid grid-cols-[auto_auto] justify-start gap-x-5 gap-y-2 sm:flex sm:flex-wrap sm:gap-x-6">
           {FOOTER_NAV.map((item) => (
             <Link key={item.href} href={item.href} className="decoration-2 underline-offset-[0.3em] hover:underline">
               {item.label}
@@ -44,7 +44,7 @@ export default function Footer() {
       </div>
 
       {/* Peeks over the bottom edge of the page. */}
-      <Portrait className="pointer-events-none absolute -bottom-[9%] right-[var(--gutter)] w-[clamp(180px,30vw,460px)] translate-y-[8%]" />
+      <Portrait className="pointer-events-none absolute -bottom-[9%] right-[var(--gutter)] w-[156px] sm:w-[clamp(180px,30vw,460px)] translate-y-[8%]" />
     </footer>
   );
 }

@@ -1,5 +1,5 @@
 /**
- * Flat colour fields. Each one is light enough to carry black ink (contrast 6.5:1 or better),
+ * Flat colour fields. Each one is light enough to carry black ink (contrast 6.3:1 or better),
  * so text and drawings on a field are always ink, in both themes.
  */
 export const FIELDS = {
@@ -13,12 +13,13 @@ export const FIELDS = {
 
 export type FieldName = keyof typeof FIELDS;
 
-/** Order the hero portrait steps through when it is clicked. Starts at the site default. */
+/**
+ * Order the hero portrait steps through when it is clicked. Starts at the site default.
+ * Marigold and lilac are left out: fixed bands in those colours sit next to the site colour.
+ */
 export const FIELD_CYCLE: FieldName[] = [
   "vermilion",
-  "marigold",
   "sky",
   "pink",
   "leaf",
-  "lilac",
 ];

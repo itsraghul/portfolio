@@ -19,11 +19,16 @@ export default function HeroPortrait() {
         type="button"
         onClick={repaint}
         aria-label="Portrait of Raghul. Press to change the site colour."
-        className="hero-rise pointer-events-auto block h-full w-full rounded-[40%] focus-visible:outline-offset-[-12px]"
+        className="hero-rise group relative block h-full w-full rounded-[40%] focus-visible:outline-none"
       >
         <Portrait
           mouth={false}
           className="h-full w-full transition-transform duration-200 active:scale-[0.98]"
+        />
+        {/* Keyboard focus rings the star on the head; a ring round the whole head would cut the copy. */}
+        <span
+          aria-hidden="true"
+          className="absolute left-[39.3%] top-[7.2%] hidden aspect-square w-[17%] -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-ink group-focus-visible:block"
         />
       </button>
     </div>

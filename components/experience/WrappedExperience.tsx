@@ -63,7 +63,7 @@ export default function WrappedExperience({ experiences }: { experiences: Experi
       {
         label: "Summary",
         background: "var(--field)",
-        content: <SummarySlide experiences={experiences} onReadList={() => switchMode("classic")} />,
+        content: <SummarySlide onReadList={() => switchMode("classic")} />,
       },
     ],
     [experiences, next, switchMode]
@@ -75,6 +75,7 @@ export default function WrappedExperience({ experiences }: { experiences: Experi
 
   return (
     <section
+      ref={story.stageRef}
       {...story.stageProps}
       aria-label="My career as a story"
       className="band flex min-h-[calc(100svh-var(--nav-h))] cursor-pointer select-none flex-col text-ink transition-[background-color] duration-500"

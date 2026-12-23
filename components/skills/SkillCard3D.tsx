@@ -149,7 +149,7 @@ export default function SkillCard3D({
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={skill.logo} alt={skill.name} width={32} height={32} />
-          <span className="text-xs font-mono font-semibold text-foreground whitespace-nowrap">
+          <span className="text-[13px] font-bold text-foreground whitespace-nowrap">
             {skill.name}
           </span>
         </div>

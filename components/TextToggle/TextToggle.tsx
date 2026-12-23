@@ -27,7 +27,7 @@ export default function TextToggle<T extends string>({
           aria-pressed={value === option.value}
           className={cn(
             "min-h-11 text-[18px] font-semibold decoration-2 underline-offset-[0.35em] transition-opacity",
-            value === option.value ? "underline" : "opacity-65 hover:opacity-100"
+            value === option.value ? "underline" : "opacity-80 hover:opacity-100"
           )}
         >
           {option.label}

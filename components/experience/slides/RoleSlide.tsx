@@ -26,7 +26,7 @@ export default function RoleSlide({ exp }: { exp: Experience }) {
             {wrapped.heroMetricLabel}
           </p>
         </Reveal>
-        <Reveal order={3} className="space-y-[clamp(6px,1.3svh,12px)] text-[clamp(17px,1.25vw,19px)] leading-[1.45]">
+        <Reveal order={3} className="space-y-[clamp(6px,1.3svh,12px)] text-[clamp(17px,min(1.5vw,2.5svh),23px)] leading-[1.45]">
           <p>{wrapped.headline}</p>
           {wrapped.secondaryMetric && (
             <p>

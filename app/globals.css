@@ -170,25 +170,19 @@
 }
 
 /*
- * Hero poster. The name is set exactly gutter to gutter, and the head is placed from the
- * letters' cap line, so both stay locked together at every width.
+ * Hero poster. The name is set exactly gutter to gutter and everything else stands on it:
+ * the head region ends at the letters' cap line, and the head hangs below that line by 21.5%
+ * of its height, so the letters always cut the face under the nose.
  */
 .hero {
   --name-ratio: 2.62; /* width of the word in ems, condensed */
   --cap-ratio: 0.729;
-  --copy-h: 200px;
+  --name-size: calc((100cqw - 2 * var(--gutter)) / var(--name-ratio));
+  --cap-h: calc(var(--name-size) * var(--cap-ratio));
+  --head-max: calc(var(--cap-h) / 0.222); /* any taller and the chin shows under the letters */
   container-type: inline-size;
   height: calc(100svh - var(--nav-h));
   min-height: 520px;
-}
-
-.hero-stage {
-  --name-size: calc((100cqw - 2 * var(--gutter)) / var(--name-ratio));
-  --cap-h: calc(var(--name-size) * var(--cap-ratio));
-  --head-h: min(
-    calc((max(100svh, 584px) - var(--nav-h) - var(--copy-h) - var(--cap-h) - var(--gutter)) / 0.79),
-    var(--cap-h) / 0.222 /* keeps the chin behind the letters */
-  );
 }
 
 .hero-name {
@@ -198,17 +192,26 @@
   letter-spacing: -0.03em;
   line-height: var(--cap-ratio);
   /* a keyline in the field colour, so the drawing's lines never merge with the letters */
-  -webkit-text-stroke: 0.036em var(--field);
+  -webkit-text-stroke: 0.025em var(--field);
   paint-order: stroke fill;
   transition: -webkit-text-stroke-color 0.5s;
   /* pull the R's side bearing back onto the gutter */
   margin-left: -0.034em;
 }
 
+/* Full-bleed, so cqw means the same thing in here as in .hero. */
+.hero-region {
+  container-type: size;
+  flex: 0 1 calc(var(--head-max) * 0.785 + 28px);
+  min-height: 0;
+  margin-bottom: calc(var(--cap-h) + var(--gutter));
+}
+
 .hero-head {
+  --head-h: min((100cqh - 28px) / 0.785, var(--head-max));
   height: var(--head-h);
   aspect-ratio: 1064 / 1024;
-  bottom: calc(var(--gutter) + var(--cap-h) - var(--head-h) * 0.215);
+  bottom: calc(var(--head-h) * -0.215);
 }
 
 @media (min-width: 640px) {
@@ -222,9 +225,15 @@
   }
 }
 
+/* Room beside the head: the copy moves off the stack and down onto the letters. */
 @media (min-width: 1200px) {
-  .hero {
-    --copy-h: 16px;
+  .hero-region {
+    flex: 1;
+  }
+
+  .hero-copy {
+    position: absolute;
+    inset: auto 0 calc(var(--cap-h) + var(--gutter) + 36px);
   }
 }
 

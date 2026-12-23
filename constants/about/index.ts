@@ -34,7 +34,7 @@ export const SKILL_DOMAINS: SkillDomain[] = [
   {
     title: "Frontend & Interface Craft",
     subtitle: "Fluid, accessible web applications built with precision.",
-    field: "marigold",
+    field: "sky",
     items: [
       { name: "TypeScript", detail: "Strict end-to-end type safety", logo: skills[1].logo },
       { name: "React & Next.js", detail: "App Router, SSR, Redux & Framer Motion", logo: skills[7].logo },
@@ -45,7 +45,7 @@ export const SKILL_DOMAINS: SkillDomain[] = [
   {
     title: "Backend, Data & AI Workflows",
     subtitle: "Multi-tenant APIs, workflow engines, and event pipelines.",
-    field: "sky",
+    field: "pink",
     items: [
       { name: "Node.js", detail: "Event-driven APIs & workflow orchestration", logo: skills[13].logo },
       { name: "Java", detail: "Production REST APIs & enterprise services", logo: skills[2].logo },
@@ -56,7 +56,7 @@ export const SKILL_DOMAINS: SkillDomain[] = [
   {
     title: "Cloud, Infrastructure & Scale",
     subtitle: "Distributed compute, containers, and resilient deployments.",
-    field: "pink",
+    field: "leaf",
     items: [
       { name: "Google Cloud Platform", detail: "Cloud Run, Cloud Tasks & production telemetry", logo: skills[10].logo },
       { name: "Docker", detail: "Reproducible containers & local dev parity", logo: skills[8].logo },
@@ -66,7 +66,7 @@ export const SKILL_DOMAINS: SkillDomain[] = [
   {
     title: "Quality & Engineering Rigor",
     subtitle: "Confidence at every release through automated verification.",
-    field: "leaf",
+    field: "marigold",
     items: [
       { name: "Playwright", detail: "End-to-end browser testing & UI stability", logo: skills[5].logo },
       { name: "JUnit 5", detail: "Unit & integration test suites for backend APIs", logo: skills[6].logo },

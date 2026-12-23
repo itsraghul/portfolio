@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ArrowDownIcon, ArrowRightIcon } from "lucide-react";
 import HeroPortrait from "@/components/landing/HeroPortrait";
@@ -8,14 +9,15 @@ const LETTERS = Array.from("RAGHUL");
 export default function HeroSection() {
   return (
     <section className="hero relative overflow-hidden bg-field text-ink transition-colors duration-500">
-      <div className="hero-stage band flex h-full flex-col pb-[var(--gutter)]">
-        <div className="pointer-events-none relative z-10 flex flex-wrap items-end gap-x-10 gap-y-4 pt-3 min-[1200px]:flex-1 min-[1200px]:justify-between min-[1200px]:pb-[calc(var(--cap-h)+36px)] min-[1200px]:pt-0">
-          <p className="max-w-[24ch] text-pretty text-[clamp(23px,1.75vw,28px)] font-medium leading-[1.2] tracking-[-0.02em] max-[1199px]:max-w-[34ch] min-[1200px]:max-w-[15em]">
+      <div className="flex h-full flex-col justify-end">
+        {/* Overlaps the head's box on wide screens, so it must not swallow clicks meant for the head. */}
+        <div className="hero-copy band pointer-events-none z-10 flex shrink-0 flex-wrap items-end gap-x-10 gap-y-3 pt-2 min-[1200px]:justify-between">
+          <p className="max-w-[15em] text-pretty text-[clamp(21px,5.9vw,26px)] font-medium leading-[1.2] tracking-[-0.02em] sm:max-w-[22em] min-[1200px]:max-w-[15em] min-[1200px]:text-[clamp(22px,1.75vw,32px)]">
             {HOMEPAGE_INFO.INTRO}
           </p>
           <nav
             aria-label="Start here"
-            className="pointer-events-auto flex flex-wrap gap-x-7 gap-y-2 text-[17px] font-semibold min-[1200px]:flex-col min-[1200px]:items-end"
+            className="pointer-events-auto flex flex-wrap gap-x-6 gap-y-2 text-[clamp(15px,4.3vw,17px)] font-semibold min-[1200px]:flex-col min-[1200px]:items-end"
           >
             <a href="#work" className="ink-link inline-flex items-center gap-1.5">
               See the work
@@ -28,21 +30,22 @@ export default function HeroSection() {
           </nav>
         </div>
 
-        {/* The head comes up from behind them. */}
-        <div className="pointer-events-none absolute inset-0">
+        <div className="hero-region relative w-full">
           <HeroPortrait />
-          <h1 className="hero-name absolute bottom-[var(--gutter)] left-[var(--gutter)] whitespace-nowrap">
-            <span className="sr-only">{HOMEPAGE_INFO.NAME_INFO}</span>
-            <span aria-hidden="true">
-              {LETTERS.map((letter, i) => (
-                <span key={i} className="hero-letter" style={{ "--i": i } as React.CSSProperties}>
-                  {letter}
-                </span>
-              ))}
-            </span>
-          </h1>
         </div>
       </div>
+
+      {/* In front of the head, which comes up from behind it. */}
+      <h1 className="hero-name pointer-events-none absolute bottom-[var(--gutter)] left-[var(--gutter)] whitespace-nowrap">
+        <span className="sr-only">{HOMEPAGE_INFO.NAME_INFO}</span>
+        <span aria-hidden="true">
+          {LETTERS.map((letter, i) => (
+            <span key={i} className="hero-letter" style={{ "--i": i } as CSSProperties}>
+              {letter}
+            </span>
+          ))}
+        </span>
+      </h1>
     </section>
   );
 }

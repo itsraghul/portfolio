@@ -13,7 +13,7 @@ All notable changes to this project will be documented in this file.
 ### Changed
 - **New design language across every page** — flat colour fields, black ink and Mona Sans replace the cards, pills, gradients and glass.
 - **Projects** are full-width rows that flood with colour on hover and open in place.
-- **Career story (`/experience`)** redrawn as one flat colour and one huge number per slide. It starts paused when reduced motion is requested, and Space now presses a focused button instead of toggling playback.
+- **Career story (`/experience`)** redrawn as one flat colour and one huge number per slide. It waits for you when reduced motion is requested or a slide is taller than the screen, and Space now presses a focused button instead of toggling playback.
 - **Footer** is now the contact section on every page.
 - The theme follows the visitor's system setting by default instead of always starting dark.
 - Homepage first-load JavaScript is down from 160 kB to 124 kB.

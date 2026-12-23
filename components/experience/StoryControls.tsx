@@ -24,7 +24,7 @@ export default function StoryControls({
   onReplay,
 }: StoryControlsProps) {
   return (
-    <div className="flex items-center justify-between gap-4 pb-4 font-semibold">
+    <div className="sticky bottom-0 flex items-center justify-between gap-4 bg-inherit pb-2 font-semibold sm:pb-4">
       <p className="tabular-nums">
         {index + 1} of {total}
       </p>

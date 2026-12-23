@@ -116,7 +116,7 @@ export default function SkillsScene() {
       <Canvas
         camera={{ position: introComplete ? [0, 3, 14] : [0, 18, 38], fov: 45 }}
         style={{
-          background: isDark ? "#000" : FIELDS.sky,
+          background: isDark ? "#000" : FIELDS.lilac,
         }}
       >
         <Suspense fallback={null}>
