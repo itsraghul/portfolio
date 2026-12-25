@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/constants";
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -9,6 +10,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: "/others",
       },
     ],
-    sitemap: "https://raghuls.dev/sitemap.xml",
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }
