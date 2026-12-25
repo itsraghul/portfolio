@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.3] - 2026-12-25
+
+### Added
+- **New project: wt-guard** — a command line tool that brings back a git worktree a coding agent deleted. It sits second on the projects page and in the homepage's Work section, with its own drawing and links to the docs and the source. The homepage now shows five projects.
+
 ## [3.0.0.2] - 2026-12-24
 
 ### Added
