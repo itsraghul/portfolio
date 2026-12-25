@@ -1,3 +1,6 @@
+/** The site's own address, used in page metadata, the sitemap and robots.txt. No trailing slash. */
+export const SITE_URL = "https://portfolio-raghul-ss-projects.vercel.app";
+
 export const SOCIAL_LINKS = {
   LINKEDIN: "https://www.linkedin.com/in/raghul-s25",
   GITHUB: "https://www.github.com/itsraghul",

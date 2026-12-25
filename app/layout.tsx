@@ -4,7 +4,7 @@ import "./globals.css";
 import NavBar from "@/components/NavBar/NavBar";
 import Footer from "@/components/Footer/Footer";
 import AppProvider from "@/components/providers/AppProvider";
-import { SHARE_IMAGES } from "@/constants";
+import { SHARE_IMAGES, SITE_URL } from "@/constants";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const monaSans = localFont({
@@ -22,14 +22,14 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://raghuls.dev"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Raghul S — Founding Software Engineer @ Velt",
     template: "%s — Raghul S",
   },
   description:
     "Raghul S is a Founding Software Engineer at Velt crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
-  authors: [{ name: "Raghul S", url: "https://raghuls.dev" }],
+  authors: [{ name: "Raghul S", url: SITE_URL }],
   keywords: [
     "Raghul S",
     "software engineer",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://raghuls.dev",
+    url: SITE_URL,
     siteName: "Raghul S",
     title: "Raghul S — Founding Software Engineer @ Velt",
     description:

@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.4] - 2026-12-25
+
+### Fixed
+- **The site's own address** — share previews, the sitemap, `robots.txt` and the structured data pointed to `raghuls.dev`, a domain that does not exist. They now use the Vercel address the site is served from, set once as `SITE_URL` in `constants/index.ts`.
+
 ## [3.0.0.3] - 2026-12-25
 
 ### Added
