@@ -1,7 +1,8 @@
 import { Project } from "@/types";
 
 /**
- * Projects ordered strictly from latest (newest) to oldest.
+ * Projects from newest to oldest, except that Font hacks keeps the first place.
+ * The homepage shows the featured ones in this order.
  */
 export const PROJECTS: Project[] = [
   {
@@ -21,6 +22,23 @@ export const PROJECTS: Project[] = [
       fontTools: "Python scripts that build every font",
       HarfBuzz: "Tests each font's output against a reference",
       Playwright: "Browser checks in Chrome, Firefox & WebKit",
+    },
+  },
+  {
+    name: "wt-guard — Bring back a deleted git worktree",
+    field: "leaf",
+    glyph: "stump",
+    stack: "Rust | Git | Claude Code",
+    description:
+      "A coding agent deletes its git worktree, and the uncommitted work goes with it. wt-guard snapshots the worktree along the way, so one command rebuilds it: edits, staged changes, untracked files, even .env. Snapshots are git commits in the shared repository; ignored files stay in a private folder outside git, so secrets are never pushed. An early version, installed from source.",
+    githubLink: "https://github.com/itsraghul/agent-guard",
+    websiteLink: "https://itsraghul.github.io/agent-guard/",
+    category: "tools",
+    featured: true,
+    techDescriptions: {
+      Rust: "Command line tool for macOS & Linux, 181 tests",
+      Git: "Each snapshot is a commit under its own ref",
+      "Claude Code": "Hooks that snapshot before a destructive command",
     },
   },
   {
