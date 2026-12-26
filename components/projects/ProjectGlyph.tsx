@@ -45,6 +45,22 @@ const GLYPHS: Record<ProjectGlyphName, ReactNode> = {
       <circle cx="113" cy="113" r="10" fill="#0b0b0b" />
     </>
   ),
+  broom: (
+    <>
+      <path d="M14 180h172" fill="none" />
+      <g fill="#0b0b0b" stroke="none">
+        <circle cx="26" cy="164" r="8" />
+        <circle cx="52" cy="158" r="11" />
+        <circle cx="30" cy="136" r="6" />
+      </g>
+      <g className="glyph-move glyph-tilt">
+        <path d="M122 84V18" fill="none" strokeWidth="13" />
+        <path d="M94 104h56l20 70H74z" />
+        <path d="M108 136l-6 36M136 136l6 36M122 136v36" fill="none" strokeWidth="6" />
+        <rect x="86" y="82" width="72" height="26" rx="11" fill="#0b0b0b" />
+      </g>
+    </>
+  ),
   joystick: (
     <>
       <path d="M36 128h128l14 44H22z" />

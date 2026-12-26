@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.6] - 2026-12-26
+
+### Added
+- **New project: sweepup** — a command line tool that stops what a coding agent leaves running, with sweepup-mcp for single MCP servers. It sits below Thirumba on the projects page, with its own drawing and links to the guide and the source.
+
 ## [3.0.0.5] - 2026-12-26
 
 ### Changed
