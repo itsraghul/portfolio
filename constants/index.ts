@@ -6,6 +6,7 @@ export const SOCIAL_LINKS = {
   GITHUB: "https://www.github.com/itsraghul",
   EMAIL: "mailto:raghul2521@gmail.com",
   VELT: "https://velt.dev",
+  SUPERFLOW: "https://usesuperflow.ai/",
 } as const;
 
 /** A page that sets its own openGraph block replaces the site-wide one, so it must repeat this. */
@@ -18,9 +19,9 @@ export const HOMEPAGE_INFO = {
   NAME_INFO: "Raghul S",
   HEADLINE: "Engineering systems that feel effortless.",
   BASIC_DESC:
-    "Founding Software Engineer crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
+    "I build the backend, automation, and developer console at Velt, and lead engineering on Superflow, its AI website QA and monitoring product.",
   INTRO:
-    "Founding engineer at Velt, building real-time collaboration, workflow automation and the backends behind them.",
+    "Founding engineer at Velt, building its backend, automation and console, and leading engineering on Superflow.",
   ROLE: "Founding Software Engineer @ Velt",
   TAGLINE: "Precision in every system. Simplicity in every interface.",
   CTA_PRIMARY: { label: "Experience Wrapped", href: "/experience" },

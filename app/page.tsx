@@ -8,11 +8,11 @@ import { SITE_URL } from "@/constants";
 export const metadata: Metadata = {
   title: "Raghul S — Founding Software Engineer @ Velt",
   description:
-    "Founding Software Engineer at Velt crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
+    "Founding Software Engineer at Velt building its backend, automation, and console, and leading engineering on Superflow, an AI website QA product.",
   openGraph: {
     title: "Raghul S — Founding Software Engineer @ Velt",
     description:
-      "Founding Software Engineer at Velt crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
+      "Founding Software Engineer at Velt building its backend, automation, and console, and leading engineering on Superflow, an AI website QA product.",
     url: SITE_URL,
   },
 };

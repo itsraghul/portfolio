@@ -16,6 +16,12 @@ export const skills: Card[] = [
   { index: 11, color: "221, 0, 49", name: "Angular", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" },
   { index: 12, color: "176, 12, 48", name: "RxJS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rxjs/rxjs-original.svg" },
   { index: 13, color: "51, 153, 51", name: "Node.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" },
+  { index: 14, color: "55, 118, 171", name: "Python", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" },
+  { index: 15, color: "132, 79, 186", name: "Terraform", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" },
+  { index: 16, color: "32, 136, 255", name: "GitHub Actions", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" },
+  { index: 17, color: "252, 199, 43", name: "Vitest", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" },
+  { index: 18, color: "0, 216, 162", name: "Puppeteer", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/puppeteer/puppeteer-original.svg" },
+  { index: 19, color: "62, 207, 142", name: "Supabase", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" },
 ];
 
 export interface SkillDomain {
@@ -43,7 +49,7 @@ export const SKILL_DOMAINS: SkillDomain[] = [
     ],
   },
   {
-    title: "Backend, Data & AI Workflows",
+    title: "Backend & Data",
     subtitle: "Multi-tenant APIs, workflow engines, and event pipelines.",
     field: "pink",
     items: [
@@ -54,6 +60,27 @@ export const SKILL_DOMAINS: SkillDomain[] = [
     ],
   },
   {
+    title: "AI & Agents",
+    subtitle: "Agents that review real web pages, and the tools they work with.",
+    field: "lilac",
+    items: [
+      { name: "LLM APIs & AI Agents", detail: "Claude, Gemini & OpenAI in production agents" },
+      { name: "MCP Servers", detail: "Superflow's tools for Claude & Cursor" },
+      { name: "Python", detail: "Agents built on Google's Agent Development Kit", logo: skills[14].logo },
+      { name: "Puppeteer", detail: "Browser automation for page-review agents", logo: skills[18].logo },
+    ],
+  },
+  {
+    title: "Platform Services",
+    subtitle: "Sign-in, billing, and storage behind real products.",
+    field: "vermilion",
+    items: [
+      { name: "SAML, SSO & SCIM", detail: "Enterprise sign-in & user provisioning" },
+      { name: "Stripe", detail: "Plans, usage credits & webhooks" },
+      { name: "Supabase", detail: "Auth, Postgres sync & edge functions", logo: skills[19].logo },
+    ],
+  },
+  {
     title: "Cloud, Infrastructure & Scale",
     subtitle: "Distributed compute, containers, and resilient deployments.",
     field: "leaf",
@@ -61,6 +88,8 @@ export const SKILL_DOMAINS: SkillDomain[] = [
       { name: "Google Cloud Platform", detail: "Cloud Run, Cloud Tasks & production telemetry", logo: skills[10].logo },
       { name: "Docker", detail: "Reproducible containers & local dev parity", logo: skills[8].logo },
       { name: "Kubernetes", detail: "Container orchestration & scalable workloads", logo: skills[9].logo },
+      { name: "Terraform", detail: "Infrastructure as code for backend services", logo: skills[15].logo },
+      { name: "GitHub Actions", detail: "CI checks, staged deploys & releases", logo: skills[16].logo },
     ],
   },
   {
@@ -69,6 +98,7 @@ export const SKILL_DOMAINS: SkillDomain[] = [
     field: "marigold",
     items: [
       { name: "Playwright", detail: "End-to-end browser testing & UI stability", logo: skills[5].logo },
+      { name: "Vitest", detail: "Fast unit tests for TypeScript services", logo: skills[17].logo },
       { name: "JUnit 5", detail: "Unit & integration test suites for backend APIs", logo: skills[6].logo },
       { name: "RxJS & Patterns", detail: "SOLID refactoring & maintainable architecture", logo: skills[12].logo },
     ],
