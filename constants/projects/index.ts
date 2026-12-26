@@ -32,7 +32,7 @@ export const PROJECTS: Project[] = [
     description:
       "A coding agent deletes its git worktree, and the uncommitted work goes with it. wt-guard snapshots the worktree along the way, so one command rebuilds it: edits, staged changes, untracked files, even .env. Snapshots are git commits in the shared repository; ignored files stay in a private folder outside git, so secrets are never pushed. An early version, installed from source.",
     githubLink: "https://github.com/itsraghul/agent-guard",
-    websiteLink: "https://itsraghul.github.io/agent-guard/",
+    websiteLink: "https://itsraghul.github.io/agent-guard/site/",
     category: "tools",
     featured: true,
     techDescriptions: {

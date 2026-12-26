@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.5] - 2026-12-26
+
+### Changed
+- **wt-guard's website link** — it opens the wt-guard guide again. The address it used now shows a home page for three tools.
+
 ## [3.0.0.4] - 2026-12-25
 
 ### Fixed
