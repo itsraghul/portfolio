@@ -4,6 +4,7 @@ export type ProjectGlyphName =
   | "signboard"
   | "stump"
   | "loop"
+  | "broom"
   | "joystick"
   | "padlock"
   | "dice"

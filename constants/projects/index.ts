@@ -1,7 +1,8 @@
 import { Project } from "@/types";
 
 /**
- * Projects from newest to oldest, except that Font hacks keeps the first place.
+ * Projects from newest to oldest, except that Font hacks keeps the first place and
+ * sweepup sits below Thirumba.
  * The homepage shows the featured ones in this order.
  */
 export const PROJECTS: Project[] = [
@@ -57,6 +58,22 @@ export const PROJECTS: Project[] = [
       TypeScript: "Latency-aware A–B loop engine",
       Supabase: "Auth, synced loops, heatmap & edge functions",
       "Spotify Web API": "Playback control, playlists & PKCE auth",
+    },
+  },
+  {
+    name: "sweepup — Stop what a coding agent leaves running",
+    field: "pink",
+    glyph: "broom",
+    stack: "Rust | macOS | MCP",
+    description:
+      "Coding agents start dev servers, file watchers and helpers, and often leave them behind. Start the agent through sweepup, and whatever it left running is stopped when it exits, crashes or is killed. It stops only what it can trace back to the agent, never by name. sweepup-mcp does the same for a single MCP server. An early version for macOS, installed from source.",
+    githubLink: "https://github.com/itsraghul/agent-guard",
+    websiteLink: "https://itsraghul.github.io/agent-guard/site/sweepup.html",
+    category: "tools",
+    techDescriptions: {
+      Rust: "Two command line tools, 69 tests",
+      macOS: "The kernel reports each process as it starts",
+      MCP: "A wrapper that goes in front of a server's command",
     },
   },
   {
