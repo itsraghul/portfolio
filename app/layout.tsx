@@ -28,13 +28,14 @@ export const metadata: Metadata = {
     template: "%s — Raghul S",
   },
   description:
-    "Raghul S is a Founding Software Engineer at Velt crafting real-time collaboration platforms, AI-powered workflow automation, and high-scale distributed backends.",
+    "Raghul S is a Founding Software Engineer at Velt, building its backend, automation, and developer console, and leading engineering on Superflow, an AI website QA product.",
   authors: [{ name: "Raghul S", url: SITE_URL }],
   keywords: [
     "Raghul S",
     "software engineer",
     "founding engineer",
     "Velt",
+    "Superflow",
     "full stack",
     "React",
     "Next.js",
@@ -49,14 +50,14 @@ export const metadata: Metadata = {
     siteName: "Raghul S",
     title: "Raghul S — Founding Software Engineer @ Velt",
     description:
-      "Founding Software Engineer at Velt building real-time collaboration, AI workflows, and distributed systems.",
+      "Founding Software Engineer at Velt building its backend, automation, and console, and leading engineering on Superflow.",
     images: SHARE_IMAGES,
   },
   twitter: {
     card: "summary_large_image",
     title: "Raghul S — Founding Software Engineer @ Velt",
     description:
-      "Founding Software Engineer at Velt building real-time collaboration, AI workflows, and distributed systems.",
+      "Founding Software Engineer at Velt building its backend, automation, and console, and leading engineering on Superflow.",
     images: ["/opengraph-image"],
   },
 };

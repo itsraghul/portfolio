@@ -1,5 +1,5 @@
 import Portrait from "@/components/portrait/Portrait";
-import { ENGINEERING_PRINCIPLES, FEATURED_STATS } from "@/constants";
+import { ENGINEERING_PRINCIPLES, FEATURED_STATS, SOCIAL_LINKS } from "@/constants";
 
 export default function AboutContent() {
   return (
@@ -15,8 +15,13 @@ export default function AboutContent() {
           <div className="mt-8 max-w-[56ch] space-y-5 text-pretty text-[clamp(18px,1.4vw,21px)] leading-[1.5]">
             <p>
               I&apos;m a software engineer focused on building products where thoughtful architecture meets
-              effortless user experience. Today at <strong>Velt</strong>, I lead development across our
-              developer console, real-time collaboration workflows, and AI automation pipelines.
+              effortless user experience. Today at <strong>Velt</strong>, I build the backend,
+              automation, and developer console. I also lead engineering on{" "}
+              <a href={SOCIAL_LINKS.SUPERFLOW} target="_blank" rel="noopener noreferrer" className="ink-link font-bold">
+                Superflow
+              </a>
+              , our website QA and monitoring product, where AI agents review sites before launch and keep
+              checking them after.
             </p>
             <p>
               Previously at <strong>ZOHO Corporation</strong>, I worked on enterprise React applications and

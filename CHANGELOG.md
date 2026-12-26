@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.7] - 2026-12-26
+
+### Added
+- **Superflow** — the homepage intro, the about page, the Velt entry on the experience page and the search descriptions now say that the Velt role covers its backend, automation and console, and leading engineering on Superflow, its website QA and monitoring product.
+- **Ten skills** — LLM APIs and AI agents, MCP servers, Python, Puppeteer, SAML/SSO/SCIM, Stripe, Supabase, Terraform, GitHub Actions and Vitest. They come with two new sections on the skills page, AI & Agents and Platform Services. The six with a logo also join the 3D globe.
+
+### Changed
+- **Superflow's link** — it opens usesuperflow.ai instead of the old address, which redirects there.
+
 ## [3.0.0.6] - 2026-12-26
 
 ### Added
