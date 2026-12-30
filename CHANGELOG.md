@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.9] - 2026-12-30
+
+### Added
+- **New project: Clip That** — a Discord bot that posts the last 30 seconds of voice chat, with voice effects such as helium and robot. It sits third on the projects page and in the homepage's Work section, below World's Worst Database, with its own drawing and links to the live site and the source. The homepage now shows seven projects.
+
 ## [3.0.0.8] - 2026-12-30
 
 ### Added

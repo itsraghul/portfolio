@@ -43,6 +43,24 @@ export const PROJECTS: Project[] = [
     },
   },
   {
+    name: "Clip That — Clip the last 30 seconds of a Discord call",
+    field: "sky",
+    glyph: "balloon",
+    stack: "TypeScript | discord.js | FFmpeg | SQLite",
+    description:
+      "Someone says something ridiculous in voice chat. Type /clip, and the last 30 seconds land in the channel as a sound file, in everyone's real voices or as helium, a robot, a walkie-talkie and more. Calls stay in memory for 60 seconds and are saved only when someone makes a clip. By default, it records only people who opt in. Open source: an early version that you run for your own server.",
+    githubLink: "https://github.com/itsraghul/clip-that",
+    websiteLink: "https://clip-that.pages.dev",
+    category: "tools",
+    featured: true,
+    techDescriptions: {
+      TypeScript: "A 60-second buffer for each speaker, lined up & mixed",
+      "discord.js": "Slash commands, buttons & live voice capture",
+      FFmpeg: "Seven voice effects, always made from the clean mix",
+      SQLite: "Remembers who opted in & who can delete each clip",
+    },
+  },
+  {
     name: "wt-guard — Bring back a deleted git worktree",
     field: "leaf",
     glyph: "stump",
