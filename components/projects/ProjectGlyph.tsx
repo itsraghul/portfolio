@@ -38,6 +38,17 @@ const GLYPHS: Record<ProjectGlyphName, ReactNode> = {
       </g>
     </>
   ),
+  balloon: (
+    <>
+      <g className="glyph-move glyph-rise">
+        <path d="M148 84c-8 12 6 18-4 34" fill="none" strokeWidth="6" />
+        <path d="M148 12c20 0 33 15 33 34 0 18-17 32-33 38-16-6-33-20-33-38 0-19 13-34 33-34z" />
+        <path d="M148 28c9 0 16 6 17 15" fill="none" strokeWidth="6" />
+      </g>
+      <path d="M40 88h120c14 0 22 9 22 22v36c0 13-8 22-22 22H86l-32 24v-24H40c-14 0-22-9-22-22v-36c0-13 8-22 22-22z" />
+      <path d="M48 122v12M69 110v36M90 118v20M111 106v44M132 116v24M153 123v10" fill="none" strokeWidth="10" />
+    </>
+  ),
   stump: (
     <>
       <g className="glyph-move glyph-tilt">
