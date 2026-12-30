@@ -20,6 +20,24 @@ const GLYPHS: Record<ProjectGlyphName, ReactNode> = {
       </g>
     </>
   ),
+  disguise: (
+    <>
+      <path d="M36 44v112c0 14 29 26 64 26s64-12 64-26V44" />
+      <ellipse cx="100" cy="44" rx="64" ry="24" />
+      <path d="M36 156c0 14 29 26 64 26s64-12 64-26" fill="none" />
+      <g className="glyph-move glyph-tilt">
+        <path d="M46 94l-20-8M154 94l20-8" fill="none" />
+        <circle cx="70" cy="98" r="22" />
+        <circle cx="130" cy="98" r="22" />
+        <g fill="#0b0b0b" stroke="none">
+          <circle cx="75" cy="100" r="7.5" />
+          <circle cx="135" cy="100" r="7.5" />
+        </g>
+        <path d="M92 98c-2 16-8 20-8 28 0 14 32 14 32 0 0-8-6-12-8-28" />
+        <path d="M100 142c-10-10-28-8-34 2-4 6-10 8-16 6 8 16 38 16 50 2 12 14 42 14 50-2-6 2-12 0-16-6-6-10-24-12-34-2z" fill="#0b0b0b" strokeWidth="4" />
+      </g>
+    </>
+  ),
   stump: (
     <>
       <g className="glyph-move glyph-tilt">

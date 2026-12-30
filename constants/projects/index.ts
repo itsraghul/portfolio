@@ -26,6 +26,23 @@ export const PROJECTS: Project[] = [
     },
   },
   {
+    name: "World's Worst Database — Hide records in chess games",
+    field: "pink",
+    glyph: "disguise",
+    stack: "JavaScript | Web Crypto | npm",
+    description:
+      "A joke key-value database that takes its job seriously. It encrypts each record, then hides it in a chess game, a playlist, meeting times, pixel art, shuffled cards, a quiz, a Go game or a badly pulled espresso. A damaged record gives an error, never a wrong value. Open source: invent your own disguise, or plug in your own database and cache. The live site uses simulated accounts, and nothing has been saved on a real platform yet.",
+    githubLink: "https://github.com/itsraghul/wwdb",
+    websiteLink: "https://worlds-worst-database.pages.dev",
+    category: "tools",
+    featured: true,
+    techDescriptions: {
+      JavaScript: "Eight disguises that turn bytes into something silly & back",
+      "Web Crypto": "AES-GCM, with keys made from your passphrase",
+      npm: "npm install worlds-worst-database",
+    },
+  },
+  {
     name: "wt-guard — Bring back a deleted git worktree",
     field: "leaf",
     glyph: "stump",
