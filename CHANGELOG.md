@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0.8] - 2026-12-30
+
+### Added
+- **New project: World's Worst Database** — a joke key-value database that hides encrypted records in chess games, playlists, meeting times and worse. It sits second on the projects page and in the homepage's Work section, with its own drawing and links to the live site and the source. The homepage now shows six projects.
+
 ## [3.0.0.7] - 2026-12-26
 
 ### Added

@@ -2,6 +2,7 @@ import type { FieldName } from "@/constants/theme";
 
 export type ProjectGlyphName =
   | "signboard"
+  | "disguise"
   | "stump"
   | "loop"
   | "broom"
